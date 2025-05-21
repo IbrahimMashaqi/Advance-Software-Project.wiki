@@ -11,5 +11,5 @@ This project was structured as instructed in the course (Advanced Software Progr
 
 ## Documentation 
 
-You can follow Project Documentation link to understand the project's structure and features, and you can refer to API Documentation to get the API requests that you will use.
+You can follow [Project Documentation](https://github.com/IbrahimMashaqi/Advance-Software-Project/wiki/Project-Documentation) link to understand the project's structure and features, and you can refer to [API Documentation](https://documenter.getpostman.com/view/43839435/2sB2qZDgt9) to get the API requests that you will use.
  
